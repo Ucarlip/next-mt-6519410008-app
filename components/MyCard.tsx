@@ -28,8 +28,8 @@ export default function MyCard() {
         <div
           style={{
             borderRadius: "10px",
-            width: 280,
-            height: 420,
+            width: 325,
+            height: 324,
             overflow: "hidden",
             display: "flex",
             alignItems: "center",
@@ -39,8 +39,8 @@ export default function MyCard() {
           <Image
             src={ITME}
             alt="Profile Picture"
-            width={280}
-            height={420}
+            width={325}
+            height={324}
             style={{ objectFit: "contain" }}
           />
         </div>
